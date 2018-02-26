@@ -1,6 +1,6 @@
 Welcome to the python wiki!
 ### ALL SOLUTION are written in sequential order as per given in hackerrank.com
-* go to  hackerrank python track 
+* go to  hackerrank all track 
 * find the python track
 * find the sub-domain name
 * go to question by counting from above.
